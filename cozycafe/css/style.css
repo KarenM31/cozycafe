@@ -1,0 +1,528 @@
+header {
+  background-color: #FFEDF6;
+  padding: 2rem;
+}
+
+nav {
+  max-width: auto;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+nav a {
+    color: #045C4E;
+    text-decoration: none;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 22px;
+}
+
+nav a.logo {
+    margin-right: auto;
+    color: #045C4E;
+    text-decoration: none;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 24px;
+}
+
+nav a:not(.logo):hover {  /*the part that says not(.logo) excludes the logo from being underlined*/
+    text-decoration: underline;
+}
+
+.home-page {
+  max-width: 1200px;
+  margin: 3.4rem auto 4.4rem;
+  padding: 0 2.4rem;
+  font-family: "Fraunces", serif;
+  color: #045C4E;
+}
+
+.home-section {
+  max-width: 919px;
+  margin: 0 auto 2.4rem;
+  display: grid;
+  grid-template-columns: 1.34fr 0.75fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.home-description {
+  background-color: #FFEDF6;
+  padding: 2.24rem 2.4rem;
+}
+
+.home-description h1 {
+  margin: 0 0 1.14rem;
+  font-size: 38px;
+  font-weight: 450;
+  text-align: center;
+  line-height: 1.14rem;
+}
+
+.home-description p {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 450;
+  line-height: 1.3;
+}
+
+.top-stories {
+  border-top: 1px solid #045C4E;
+  padding-top: 2rem;
+}
+
+.stories-heading {
+  width: fit-content;
+  margin: 0 auto 2.24rem;
+  font-size: 51px;
+  font-weight: 450;
+  line-height: 1.1;
+  text-decoration: underline;
+  padding-bottom: 0.16rem;
+}
+
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 2.4rem;
+}
+
+.story-row {
+  text-align: center;
+}
+
+.story-row img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.story-row h3 {
+  margin: 0.84rem 0 0;
+  font-size: 17px;
+  font-weight: 450;
+  line-height: 1.2;
+}
+
+
+
+
+.about-theme header {
+  background-color: #FFEDF6;
+  padding: 2rem;
+}
+
+.about-theme nav {
+  max-width: auto;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.about-theme nav a {
+    color: #045C4E;
+    text-decoration: none;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 22px;
+}
+
+.about-theme nav a.logo {
+    margin-right: auto;
+    color: #045C4E;
+    text-decoration: none;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 24px;
+}
+
+.about-theme nav a:not(.logo):hover {  /*the part that says not(.logo) excludes the logo from being underlined*/
+    text-decoration: underline;
+}
+
+.about-page {
+  max-width: 1200px;
+  margin: auto;
+  padding: 3rem; /*this is for all the padding*/
+  display: grid; /*puts content into a block-level grid container*/
+  grid-template-columns: 1.15fr 1fr;/*this sets the number and width of columns into a css grid container and the fr makes 2 columns where the second is twice as wide as the first*/
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.about-content {
+  background-color: #FFEDF6;
+  padding: 2.5rem 2.75rem; /*The first number stands for padding top and bottom while the second one stands for padding left and right*/
+  font-family: "Fraunces", serif;
+  color: #045C4E;
+}
+
+.about-content h1 {
+  margin: 0 0 1rem; /*first number is for margin top the next is for margin left and right and the last is for margin bottom*/
+  font-size: 35px;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.about-content p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.about-image img {
+  display: block;
+  width: 100%;
+  height: 308px;
+  object-fit: cover;
+}
+
+
+
+.cinema-theme header {
+  background-color: #FFEDF6;
+  padding: 2rem;
+}
+
+.cinema-theme nav {
+  max-width: auto;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.cinema-theme nav a {
+    color: #045C4E;
+    text-decoration: none;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 22px;
+}
+
+.cinema-theme nav a.logo {
+    margin-right: auto;
+    color: #045C4E;
+    text-decoration: none;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 24px;
+}
+
+.cinema-theme nav a:not(.logo):hover {  /*the part that says not(.logo) excludes the logo from being underlined*/
+    text-decoration: underline;
+}
+
+.cinema-page {
+  max-width: 1200px;
+  margin: 3rem auto 4.5rem;
+  padding: 0 2.5rem;
+  font-family: "Fraunces", serif;
+  color: #045C4E;
+}
+
+.cinema-heading {
+  width: fit-content;
+  margin: 0 auto 2.5rem;
+  font-size: 51px;
+  font-weight: 450;
+  line-height: 1.1;
+  text-decoration: underline;
+  padding-bottom: 0.16rem;
+}
+
+.cinema-featured {
+  max-width: 538px;
+  margin: 0 auto 2.75rem;
+  text-align: center;
+}
+
+.cinema-featured img {
+  display: block;
+  width: 100%;
+  height: 309px;
+  object-fit: cover;
+}
+
+.cinema-featured p {
+  margin: 0.9rem 0 0;
+  font-size: 19px;
+  font-weight: 450;
+}
+
+.cinema-grid {
+  border-top: 1px solid #045C4E;
+  padding-top: 2.4rem;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 2.23rem;
+}
+
+.cinema-row {
+  text-align: center;
+}
+
+.cinema-row img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.cinema-row h2 {
+  margin: 0.84rem 0 0;
+  font-size: 17px;
+  font-weight: 450;
+  line-height: 1.2;
+}
+
+
+
+.library-theme header {
+  background-color: #045C4E;
+  padding: 2rem;
+}
+
+.library-theme nav {
+  max-width: auto;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.library-theme nav a {
+    color: #FFEDF6;
+    text-decoration: none;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 22px;
+}
+
+.library-theme nav a.logo {
+    margin-right: auto;
+    color: #FFEDF6;
+    text-decoration: none;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 24px;
+}
+
+.library-theme nav a:not(.logo):hover {  /*the part that says not(.logo) excludes the logo from being underlined*/
+    text-decoration: underline;
+}
+
+.library-page {
+  max-width: 1200px;
+  margin: 3rem auto 4.4rem;
+  padding: 0 2.5rem;
+  font-family: "Fraunces", serif;
+  color: #045C4E;
+}
+
+.library-heading {
+  width: fit-content;
+  margin: 0 auto 2.5rem;
+  font-size: 51px;
+  font-weight: 450;
+  line-height: 1.1;
+  text-decoration: underline;
+  padding-bottom: 0.15rem;
+}
+
+.library-featured {
+  max-width: 538px;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.library-featured img {
+  display: block;
+  width: 100%;
+  height: 309px;
+  object-fit: cover;
+}
+
+.library-featured p {
+  margin: 0.9rem 0 0;
+  font-size: 19px;
+  font-weight: 450;
+}
+
+.library-list {
+  border-top: 1px solid #045C4E;
+  padding-top: 2.74rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.23rem;
+}
+
+.library-row {
+  max-width: 722px;
+  width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 382px 1fr;
+  gap: 2.3rem;
+  align-items: center;
+}
+
+.library-row img{
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.library-row h2 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 450;
+  line-height: 1.2;
+  text-align: left;
+}
+
+
+
+.creativezone-theme header {
+  background-color: #045C4E;
+  padding: 2rem;
+}
+
+.creativezone-theme nav {
+  max-width: auto;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.creativezone-theme nav a {
+    color: #FFEDF6;
+    text-decoration: none;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 22px;
+}
+
+.creativezone-theme nav a.logo {
+    margin-right: auto;
+    color: #FFEDF6;
+    text-decoration: none;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto; /*this tweaks letter shaps for readability*/
+    font-weight: 600;
+    font-style: normal;
+    font-size: 24px;
+}
+
+.creativezone-theme nav a:not(.logo):hover {  /*the part that says not(.logo) excludes the logo from being underlined*/
+    text-decoration: underline;
+}
+
+.creativezone-page {
+  max-width: 1200px;
+  margin: 3rem auto 4.5rem;
+  padding: 0 2.5rem;
+  font-family: "Fraunces", serif;
+  color: #045C4E;
+}
+
+.creativezone-heading {
+  width: fit-content; /*this tells the css element to shrink-wrap without overflowing the parent container*/
+  margin: 0 auto 3rem;
+  font-size: 51px;
+  font-weight: 450;
+  line-height: 1.1;
+  text-decoration: underline;
+  padding-bottom: 0.16rem;
+}
+
+.creativezone-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2.23rem;
+  align-items: start;
+}
+
+.creativezone-content {
+  margin: 0;
+  text-align: center;
+}
+
+.creativezone-content img {
+  display: block;
+  width: 100%;
+  height: 358px;
+  object-fit: cover;
+}
+
+.creativezone-content p {
+  margin: 0.8rem 0 0;
+  font-size: 19px;
+  font-weight: 450;
+}
+
+.creativezone-list {
+  border-left: 1px solid #045C4E;
+  padding-left: 2.24rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.33rem;
+}
+
+.creativezone-row {
+  display: grid;
+  grid-template-columns: 195px 1fr;
+  gap: 1.4rem;
+  align-items: center;
+}
+
+.creativezone-row img{
+  display: block;
+  width: 100%;
+  height: 115px;
+  object-fit: cover;
+}
+
+.creativezone-row h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 450;
+  line-height: 1.2;
+  text-align: center;
+}
